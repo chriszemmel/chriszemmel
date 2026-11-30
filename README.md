@@ -26,4 +26,5 @@ Now and then a small piece of it ends up open source here.
 [![zyric.de](https://img.shields.io/badge/zyric.de-7C3AED?style=flat-square&logoColor=white)](https://zyric.de)
 [![Email](https://img.shields.io/badge/chris@zyric.de-14101F?style=flat-square&logo=maildotru&logoColor=C4B5FD)](mailto:chris@zyric.de)
 
-Germany, Greater Karlsruhe area. German native, English fluent.
+Germany, Greater Karlsruhe area.\
+German native, English fluent.
