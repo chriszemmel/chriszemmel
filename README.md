@@ -1,11 +1,11 @@
-<img alt="Zyric. From data model to deploy. AI Systems Engineer and Founding CTO." src="./assets/header.png">
+<img alt="Zyric. From data model to deploy. Founder &amp; AI Systems Engineer." src="./assets/header.png">
 
-I build production AI systems end to end and run them myself: self-hosted AI
-control planes, agent fleets, and products on top of them.
+I build software products end to end and run them in production myself.
+Backend, infrastructure, deployment, and whatever breaks at 3 a.m.
 
-I design the system, direct AI to implement it, and let tests, typed schemas and
-invariants decide whether it is true. No green state over a failed step, and no
-trust in a payload I did not produce.
+I usually have several projects in flight at once and ship fast, but nothing
+goes live without strict types and tests that actually run.
+Now and then a small piece of it ends up open source here.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-14101F?style=flat-square&logo=typescript&logoColor=C4B5FD)
 ![Node.js](https://img.shields.io/badge/Node.js-14101F?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
